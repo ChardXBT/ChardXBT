@@ -1,11 +1,9 @@
 # Hi, I'm Eric (˶ᵔ ᵕ ᵔ˶)
 
-**My 3 mottos**
+**Everything is a donut**
 
 <ol type="a">
-  <li>Make something people need.</li>
-  <li>You need to think bigger.</li>
-  <li>Do what others can't.</li>
+  <li>Make something sweet.</li>
 </ol>
 
 **A bit about me**
